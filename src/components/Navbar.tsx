@@ -19,7 +19,7 @@ export function Navbar() {
           <div className="flex items-center">
             <a href="#" className="flex-shrink-0 flex items-center">
               <img 
-                src="https://i.postimg.cc/vHTrg8P0/Chat-GPT-Image-11-05-2026-11-47-34.png" 
+                src="https://i.postimg.cc/5tGzCD0x/Chat-GPT-Image-11-05-2026-12-27-19.png" 
                 alt="DK Treinamentos Logo" 
                 className="h-10 md:h-12 w-auto"
               />

@@ -9,7 +9,7 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-3 mb-6">
               <img 
-                src="https://i.postimg.cc/vHTrg8P0/Chat-GPT-Image-11-05-2026-11-47-34.png" 
+                src="https://i.postimg.cc/5tGzCD0x/Chat-GPT-Image-11-05-2026-12-27-19.png" 
                 alt="DK Treinamentos Logo" 
                 className="h-12 w-auto grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
               />
@@ -41,7 +41,7 @@ export function Footer() {
             <h3 className="text-white text-[10px] uppercase font-bold tracking-widest mb-6">Redes Sociais</h3>
             <p className="text-sm mb-4 text-gray-400">Siga a DK Treinamentos para ficar por dentro das novidades e conteúdos de segurança.</p>
             <div className="flex gap-4">
-              <a href="https://instagram.com/dktreinamentos" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm border border-white/10 bg-[#0A0A0A] flex items-center justify-center hover:bg-[#FFD700] hover:text-black transition-all text-gray-400 border-[#FFD700]/30">
+              <a href="https://instagram.com/treinamentosdk" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm border border-white/10 bg-[#0A0A0A] flex items-center justify-center hover:bg-[#FFD700] hover:text-black transition-all text-gray-400 border-[#FFD700]/30">
                 <Instagram className="w-5 h-5" />
               </a>
               <a href="https://facebook.com/DK-TREINAMENTOS" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-sm border border-white/10 bg-[#0A0A0A] flex items-center justify-center hover:bg-[#FFD700] hover:text-black transition-all text-gray-400 border-[#FFD700]/30">

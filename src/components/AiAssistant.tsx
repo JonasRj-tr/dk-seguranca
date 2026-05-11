@@ -60,7 +60,7 @@ export function AiAssistant() {
                 Chamar no WhatsApp
               </a>
               <a 
-                href="https://instagram.com/dktreinamentos" 
+                href="https://instagram.com/treinamentosdk" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-full text-[10px] uppercase tracking-widest bg-pink-500/10 border border-pink-500/30 hover:bg-pink-500 text-pink-500 hover:text-white py-2 flex items-center gap-2 justify-center transition-all font-bold"

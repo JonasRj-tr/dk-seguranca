@@ -52,7 +52,7 @@ export function SplashScreen() {
                className="relative"
              >
                 <img 
-                  src="https://i.postimg.cc/vHTrg8P0/Chat-GPT-Image-11-05-2026-11-47-34.png" 
+                  src="https://i.postimg.cc/5tGzCD0x/Chat-GPT-Image-11-05-2026-12-27-19.png" 
                   alt="DK Treinamentos Logo" 
                   className="w-64 md:w-80 h-auto"
                 />
